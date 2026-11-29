@@ -16,7 +16,7 @@ Besides, building together is what open source is about. You would be very welco
 
 Stewards look after the organisation itself: bringing projects in, organisation settings, the npm organisation, and code of conduct reports. They do not decide how individual projects are run.
 
-The current steward is [@danielroe](https://github.com/danielroe).
+The current stewards are [@danielroe](https://github.com/danielroe), [@antfu](https://github.com/antfu) and [@ghostdevv](https://github.com/ghostdevv).
 
 ## Projects
 
@@ -29,6 +29,8 @@ Releases are published from each project's own repository, and to their own npm 
 ## Getting involved
 
 The best way to get involved is to pitch in on a project that is already here: answer a question, fix a bug, or review a pull request. Maintainers often invite people they have worked with to join their project's team, so this is also how people become maintainers.
+
+Conversation happens on [Discord](https://chat.made-in-common.dev). Decisions are recorded on GitHub.
 
 ## Bringing a project
 
